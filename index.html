@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoundSys – Care Management Software</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="20" fill="#1d4ed8"/>
+          <path d="M12 20a8 8 0 1 1 16 0A8 8 0 0 1 12 20z" fill="#fff" opacity="0.2"/>
+          <path d="M20 12v8l5 3" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="20" cy="20" r="3" fill="#60a5fa"/>
+        </svg>
+        <span class="logo-text">RoundSys</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#compliance" class="nav-link">Compliance</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-ghost">Log In</a>
+        <a href="#pricing" class="btn btn-primary">Book a Demo</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features" class="nav-link">Features</a>
+      <a href="#how-it-works" class="nav-link">How It Works</a>
+      <a href="#compliance" class="nav-link">Compliance</a>
+      <a href="#pricing" class="nav-link">Pricing</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <div class="mobile-actions">
+        <a href="#" class="btn btn-ghost full-width">Log In</a>
+        <a href="#pricing" class="btn btn-primary full-width">Book a Demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="badge">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="8" fill="#dbeafe"/><path d="M5 8l2 2 4-4" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          CQC Compliant &amp; GDPR Ready
+        </div>
+        <h1 class="hero-title">The Smart Way to<br/><span class="gradient-text">Manage Care</span></h1>
+        <p class="hero-subtitle">
+          RoundSys is an all-in-one digital care management platform built for domiciliary agencies, supported living providers, and care homes. Streamline rostering, care planning, medication records, and compliance — all in one place.
+        </p>
+        <div class="hero-cta">
+          <a href="#pricing" class="btn btn-primary btn-lg">Start for Free</a>
+          <a href="#how-it-works" class="btn btn-outline btn-lg">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="8" stroke="#1d4ed8" stroke-width="1.5"/><path d="M7 6l4 3-4 3V6z" fill="#1d4ed8"/></svg>
+            Watch Demo
+          </a>
+        </div>
+        <div class="hero-trust">
+          <span class="trust-item"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>No credit card required</span>
+          <span class="trust-item"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Free forever plan</span>
+          <span class="trust-item"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Setup in minutes</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="dashboard-mockup">
+          <div class="mockup-header">
+            <div class="mockup-dot red"></div>
+            <div class="mockup-dot yellow"></div>
+            <div class="mockup-dot green"></div>
+            <span class="mockup-title">RoundSys Dashboard</span>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-sidebar">
+              <div class="sidebar-item active">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="5" height="5" rx="1" fill="currentColor"/><rect x="9" y="2" width="5" height="5" rx="1" fill="currentColor"/><rect x="2" y="9" width="5" height="5" rx="1" fill="currentColor"/><rect x="9" y="9" width="5" height="5" rx="1" fill="currentColor"/></svg>
+                Dashboard
+              </div>
+              <div class="sidebar-item">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M2 14c0-3.314 2.686-5 6-5s6 1.686 6 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                Service Users
+              </div>
+              <div class="sidebar-item">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="3" width="12" height="10" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M5 3V2M11 3V2M2 7h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                Rota
+              </div>
+              <div class="sidebar-item">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                Medication
+              </div>
+              <div class="sidebar-item">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 4h10M3 8h7M3 12h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                Reports
+              </div>
+            </div>
+            <div class="mockup-main">
+              <div class="mockup-stats">
+                <div class="stat-card">
+                  <span class="stat-num">24</span>
+                  <span class="stat-label">Active Users</span>
+                </div>
+                <div class="stat-card green">
+                  <span class="stat-num">98%</span>
+                  <span class="stat-label">Tasks Done</span>
+                </div>
+                <div class="stat-card blue">
+                  <span class="stat-num">12</span>
+                  <span class="stat-label">Visits Today</span>
+                </div>
+              </div>
+              <div class="mockup-chart">
+                <div class="chart-bar" style="--h:60%"></div>
+                <div class="chart-bar" style="--h:80%"></div>
+                <div class="chart-bar" style="--h:50%"></div>
+                <div class="chart-bar active" style="--h:90%"></div>
+                <div class="chart-bar" style="--h:70%"></div>
+                <div class="chart-bar" style="--h:65%"></div>
+                <div class="chart-bar" style="--h:85%"></div>
+              </div>
+              <div class="mockup-tasks">
+                <div class="task-item done">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" fill="#dcfce7"/><path d="M3.5 6l2 2 3-3" stroke="#16a34a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Morning medication — Smith, J.
+                </div>
+                <div class="task-item done">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" fill="#dcfce7"/><path d="M3.5 6l2 2 3-3" stroke="#16a34a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Care plan updated — Brown, M.
+                </div>
+                <div class="task-item pending">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" fill="#fef9c3"/><path d="M6 3.5v3l1.5 1.5" stroke="#ca8a04" stroke-width="1.2" stroke-linecap="round"/></svg>
+                  Afternoon visit — Davis, P.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating badges -->
+        <div class="floating-badge badge-left">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#dcfce7"/><path d="M6 10l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          CQC Compliant
+        </div>
+        <div class="floating-badge badge-right">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="10" fill="#dbeafe"/><path d="M10 5v5l3 2" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/></svg>
+          Real-time Sync
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" fill="none" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 80V40C360 0 720 80 1080 40L1440 0V80H0Z" fill="#f8fafc"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== SOCIAL PROOF ===== -->
+  <section class="social-proof">
+    <div class="container">
+      <p class="proof-label">Trusted by care providers across the UK</p>
+      <div class="logos-row">
+        <div class="logo-placeholder">HomeFirst Care</div>
+        <div class="logo-placeholder">SunlightLiving</div>
+        <div class="logo-placeholder">Harbour Care</div>
+        <div class="logo-placeholder">PrimeCare Group</div>
+        <div class="logo-placeholder">BrightPath</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Features</span>
+        <h2 class="section-title">Everything you need to run<br/>a modern care service</h2>
+        <p class="section-subtitle">One platform to manage your entire care operation — from first contact to ongoing compliance.</p>
+      </div>
+
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon blue">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="5" width="22" height="18" rx="2.5" stroke="#1d4ed8" stroke-width="2"/><path d="M8 5V3M20 5V3M3 11h22" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/><path d="M8 16h4M8 20h7" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="feature-title">Digital Care Planning</h3>
+          <p class="feature-desc">Create personalised, fully customisable care plans. Templates for all care types — updated in real time and accessible from any device.</p>
+          <a href="#" class="feature-link">Learn more →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon green">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4l2.5 5h5.5l-4.5 3.5 1.5 5.5L14 15l-5 3 1.5-5.5L6 9h5.5L14 4z" stroke="#16a34a" stroke-width="2" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="feature-title">eMAR — Medication Records</h3>
+          <p class="feature-desc">Electronic medication administration records with alerts for missed doses, audit trails, and full PRN management. Stay CQC compliant with ease.</p>
+          <a href="#" class="feature-link">Learn more →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon purple">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="10" r="5" stroke="#7c3aed" stroke-width="2"/><path d="M5 25c0-4.97 4.03-8 9-8s9 3.03 9 8" stroke="#7c3aed" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="feature-title">Staff Rostering</h3>
+          <p class="feature-desc">Drag-and-drop rota builder with conflict detection, availability tracking, and automated notifications. Reduce no-shows and admin time.</p>
+          <a href="#" class="feature-link">Learn more →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon orange">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="4" y="4" width="20" height="20" rx="2.5" stroke="#ea580c" stroke-width="2"/><path d="M9 14l3.5 3.5 7-7" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="feature-title">Task &amp; Activity Tracking</h3>
+          <p class="feature-desc">Real-time task completion tracking with GPS-verified check-ins. Managers get instant visibility of all visits, with missed task alerts.</p>
+          <a href="#" class="feature-link">Learn more →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon teal">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 4v20M4 14h20" stroke="#0d9488" stroke-width="2" stroke-linecap="round"/><rect x="9" y="9" width="10" height="10" rx="1.5" stroke="#0d9488" stroke-width="2"/></svg>
+          </div>
+          <h3 class="feature-title">Offline Mobile App</h3>
+          <p class="feature-desc">Full iOS and Android apps that work even without signal. Notes, tasks, and updates sync automatically when connectivity is restored.</p>
+          <a href="#" class="feature-link">Learn more →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon red">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 6v8l4 3" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/><circle cx="14" cy="14" r="10" stroke="#dc2626" stroke-width="2"/></svg>
+          </div>
+          <h3 class="feature-title">Incident &amp; Alert Management</h3>
+          <p class="feature-desc">Log incidents, safeguarding concerns, and near-misses directly in the app. Automated escalation alerts keep managers informed instantly.</p>
+          <a href="#" class="feature-link">Learn more →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon indigo">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><rect x="3" y="8" width="22" height="15" rx="2" stroke="#4f46e5" stroke-width="2"/><path d="M8 8V6a6 6 0 0 1 12 0v2" stroke="#4f46e5" stroke-width="2"/><circle cx="14" cy="16" r="2" fill="#4f46e5"/></svg>
+          </div>
+          <h3 class="feature-title">Role-Based Access Control</h3>
+          <p class="feature-desc">Granular permissions for managers, coordinators, care workers, and families. Only the right people see the right information.</p>
+          <a href="#" class="feature-link">Learn more →</a>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon sky">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M6 20l4-4 4 4 8-8" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="4" width="22" height="20" rx="2.5" stroke="#0284c7" stroke-width="2"/></svg>
+          </div>
+          <h3 class="feature-title">Compliance Reporting</h3>
+          <p class="feature-desc">One-click CQC-ready reports. Audit trails, KPI dashboards, and exportable documents keep you inspection-ready at all times.</p>
+          <a href="#" class="feature-link">Learn more →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how-it-works section bg-light" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">How It Works</span>
+        <h2 class="section-title">Up and running in minutes</h2>
+        <p class="section-subtitle">No lengthy implementation projects. RoundSys is designed to be intuitive from day one.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Create your organisation</h3>
+            <p>Sign up and set up your organisation profile in minutes. Add your team members, define roles, and configure your service settings.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Add service users</h3>
+            <p>Import or create service user profiles with care needs, preferences, contacts, and custom care plan templates.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Build your rota</h3>
+            <p>Assign carers to visits, set recurring schedules, and let RoundSys handle the scheduling conflicts and notifications.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Go live</h3>
+            <p>Your team downloads the mobile app and starts recording tasks, notes, and medication in real time — everything is synced instantly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMPLIANCE ===== -->
+  <section class="compliance section" id="compliance">
+    <div class="container compliance-container">
+      <div class="compliance-content">
+        <span class="section-tag">Compliance &amp; Security</span>
+        <h2 class="section-title">Built for the UK care sector</h2>
+        <p class="compliance-text">
+          RoundSys was built from the ground up with UK regulatory requirements in mind. Whether you're preparing for a CQC inspection or simply keeping your team on track, our platform ensures you're always one step ahead.
+        </p>
+        <ul class="compliance-list">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#dcfce7"/><path d="M6 10l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            CQC Key Lines of Enquiry (KLOEs) aligned
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#dcfce7"/><path d="M6 10l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            GDPR compliant data handling and storage
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#dcfce7"/><path d="M6 10l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Hosted on UK DigitalOcean data centres
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#dcfce7"/><path d="M6 10l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Full audit trails and access logs
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#dcfce7"/><path d="M6 10l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Data encrypted at rest and in transit
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" fill="#dcfce7"/><path d="M6 10l3 3 5-5" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Regular penetration testing
+          </li>
+        </ul>
+      </div>
+      <div class="compliance-badges">
+        <div class="badge-card">
+          <div class="badge-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M20 4l14 6v10c0 8-6 15-14 17C6 35 0 28 0 20V10L20 4z" fill="#dbeafe"/><path d="M20 4l14 6v10c0 8-6 15-14 17C6 35 0 28 0 20V10L20 4z" stroke="#1d4ed8" stroke-width="2"/><path d="M13 20l5 5 9-9" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <strong>CQC Compliant</strong>
+          <span>Fully aligned with CQC inspection frameworks</span>
+        </div>
+        <div class="badge-card">
+          <div class="badge-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="4" y="10" width="32" height="24" rx="4" fill="#f0fdf4"/><rect x="4" y="10" width="32" height="24" rx="4" stroke="#16a34a" stroke-width="2"/><path d="M20 16v14M13 23h14" stroke="#16a34a" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <strong>GDPR Ready</strong>
+          <span>Full data subject rights &amp; breach notification</span>
+        </div>
+        <div class="badge-card">
+          <div class="badge-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="16" fill="#fdf4ff"/><circle cx="20" cy="20" r="16" stroke="#7c3aed" stroke-width="2"/><path d="M14 20a6 6 0 1 1 12 0 6 6 0 0 1-12 0z" stroke="#7c3aed" stroke-width="2"/><circle cx="20" cy="20" r="2" fill="#7c3aed"/></svg>
+          </div>
+          <strong>ISO 27001</strong>
+          <span>Information security management certified</span>
+        </div>
+        <div class="badge-card">
+          <div class="badge-icon">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="8" y="4" width="24" height="32" rx="3" fill="#fff7ed"/><rect x="8" y="4" width="24" height="32" rx="3" stroke="#ea580c" stroke-width="2"/><path d="M14 14h12M14 20h12M14 26h8" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <strong>Audit Ready</strong>
+          <span>Complete audit trails for every action</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section bg-light" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">Loved by care providers</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"RoundSys transformed the way we manage our domiciliary service. The mobile app is incredibly easy for carers to use, and managers can see everything in real time. Our last CQC inspection went brilliantly."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SR</div>
+            <div>
+              <strong>Sarah R.</strong>
+              <span>Registered Manager, HomeFirst Care</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card featured">
+          <div class="stars">★★★★★</div>
+          <p>"We switched from paper-based records and the difference is night and day. The medication module alone has saved us countless hours and gives us complete confidence in our compliance. The support team is phenomenal."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JM</div>
+            <div>
+              <strong>James M.</strong>
+              <span>Director, Harbour Care Services</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The rostering feature has cut our admin time by half. Being able to see staff availability, send notifications, and manage the rota from my phone has been a game changer for our supported living service."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">PD</div>
+            <div>
+              <strong>Priya D.</strong>
+              <span>Operations Lead, BrightPath Living</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRICING ===== -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pricing</span>
+        <h2 class="section-title">Simple, transparent pricing</h2>
+        <p class="section-subtitle">Start free. Scale as you grow. No hidden fees, no long-term contracts.</p>
+      </div>
+
+      <div class="pricing-toggle">
+        <span class="toggle-label active" id="monthly-label">Monthly</span>
+        <label class="toggle-switch">
+          <input type="checkbox" id="billingToggle" />
+          <span class="toggle-slider"></span>
+        </label>
+        <span class="toggle-label" id="annual-label">Annual <em class="save-badge">Save 20%</em></span>
+      </div>
+
+      <div class="pricing-grid">
+
+        <div class="price-card">
+          <div class="plan-name">Starter</div>
+          <div class="plan-desc">Perfect for small care providers getting started with digital care management.</div>
+          <div class="plan-price">
+            <span class="currency">£</span>
+            <span class="amount" data-monthly="0" data-annual="0">0</span>
+            <span class="period">/month</span>
+          </div>
+          <a href="#contact" class="btn btn-outline btn-full">Get Started Free</a>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 10 service users</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 5 staff accounts</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Basic care planning</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Task tracking</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Mobile app (iOS &amp; Android)</li>
+            <li class="disabled"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/></svg>eMAR module</li>
+            <li class="disabled"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M4 4l8 8M12 4l-8 8" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/></svg>Compliance reporting</li>
+          </ul>
+        </div>
+
+        <div class="price-card popular">
+          <div class="popular-badge">Most Popular</div>
+          <div class="plan-name">Professional</div>
+          <div class="plan-desc">For growing care providers who need the full suite of tools and reporting.</div>
+          <div class="plan-price">
+            <span class="currency">£</span>
+            <span class="amount" data-monthly="149" data-annual="119">149</span>
+            <span class="period">/month</span>
+          </div>
+          <a href="#contact" class="btn btn-primary btn-full">Start Free Trial</a>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited service users</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Unlimited staff accounts</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full care planning suite</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>eMAR &amp; medication management</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Staff rostering &amp; rota</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Compliance reporting</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Priority support</li>
+          </ul>
+        </div>
+
+        <div class="price-card">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-desc">Custom solutions for large care groups and multi-location organisations.</div>
+          <div class="plan-price">
+            <span class="amount enterprise-price">Custom</span>
+          </div>
+          <a href="#contact" class="btn btn-outline btn-full">Contact Sales</a>
+          <ul class="plan-features">
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Professional</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Multi-site management</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Custom integrations &amp; API</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Dedicated account manager</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>SLA guarantee</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>On-site training available</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#16a34a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>White-label options</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="cta-banner">
+    <div class="container cta-container">
+      <div class="cta-content">
+        <h2>Ready to transform your care service?</h2>
+        <p>Join hundreds of UK care providers already using RoundSys to deliver better, safer care.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#pricing" class="btn btn-white btn-lg">Start for Free</a>
+        <a href="#contact" class="btn btn-outline-white btn-lg">Talk to an Expert</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact section bg-light" id="contact">
+    <div class="container contact-container">
+      <div class="contact-info">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">We'd love to hear from you</h2>
+        <p>Whether you want to book a demo, ask a question, or find out more about how RoundSys can help your organisation — our friendly UK-based team is here to help.</p>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M4 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" stroke="#1d4ed8" stroke-width="1.5"/><path d="M2 6l9 7 9-7" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span>hello@roundsys.com</span>
+          </div>
+          <div class="contact-item">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M15.5 16.5c-6.6 0-10-3.4-10-10 0-.6.4-1.1 1-1.2l2-.5c.6-.1 1.2.2 1.4.8l.8 2c.2.5 0 1.1-.4 1.4l-1 .8c.9 2 2.4 3.5 4.4 4.4l.8-1c.3-.4.9-.6 1.4-.4l2 .8c.6.2.9.8.8 1.4l-.5 2c-.1.6-.6 1-1.2 1z" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span>0330 123 4567</span>
+          </div>
+          <div class="contact-item">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2C7.7 2 5 4.7 5 8c0 4.4 6 12 6 12s6-7.6 6-12c0-3.3-2.7-6-6-6z" stroke="#1d4ed8" stroke-width="1.5"/><circle cx="11" cy="8" r="2" stroke="#1d4ed8" stroke-width="1.5"/></svg>
+            <span>United Kingdom</span>
+          </div>
+          <div class="contact-item">
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="#1d4ed8" stroke-width="1.5"/><path d="M11 6v5l3 3" stroke="#1d4ed8" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span>Mon–Fri, 9am–5:30pm GMT</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName">First name</label>
+            <input type="text" id="firstName" placeholder="Jane" required />
+          </div>
+          <div class="form-group">
+            <label for="lastName">Last name</label>
+            <input type="text" id="lastName" placeholder="Smith" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Work email</label>
+          <input type="email" id="email" placeholder="jane@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="organisation">Organisation</label>
+          <input type="text" id="organisation" placeholder="Care Home / Agency name" />
+        </div>
+        <div class="form-group">
+          <label for="subject">How can we help?</label>
+          <select id="subject">
+            <option value="">Select a topic</option>
+            <option>Book a demo</option>
+            <option>Pricing enquiry</option>
+            <option>Technical support</option>
+            <option>Partnership</option>
+            <option>General enquiry</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Tell us a bit about your organisation and what you're looking for..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        <p class="form-note">We typically respond within one business day.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="20" fill="#1d4ed8"/>
+            <path d="M12 20a8 8 0 1 1 16 0A8 8 0 0 1 12 20z" fill="#fff" opacity="0.2"/>
+            <path d="M20 12v8l5 3" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="20" cy="20" r="3" fill="#60a5fa"/>
+          </svg>
+          <span class="logo-text" style="color:#fff">RoundSys</span>
+        </a>
+        <p>The all-in-one digital care management platform for UK care providers. Easy to use. Great support. CQC compliant.</p>
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="1" y="1" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/><path d="M6 8v6M6 6v.5M10 14v-3a2 2 0 0 1 4 0v3M10 8v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M18 3.5c-.7.3-1.4.5-2.2.6.8-.5 1.4-1.3 1.7-2.2-.7.4-1.5.7-2.4.9C14.3 2 13.3 1.5 12.2 1.5c-2.2 0-3.9 1.8-3.9 3.9 0 .3 0 .6.1.9C5.4 6.1 3 4.7 1.4 2.6c-.4.6-.6 1.3-.6 2.1 0 1.4.7 2.6 1.7 3.3-.6 0-1.2-.2-1.7-.5v.1c0 1.9 1.3 3.5 3.1 3.8-.3.1-.7.1-1 .1-.3 0-.5 0-.8-.1.5 1.6 2 2.8 3.8 2.8-1.4 1.1-3.1 1.7-5 1.7-.3 0-.7 0-1-.1C1.9 17.3 3.8 18 5.8 18c7 0 10.8-5.8 10.8-10.8v-.5c.7-.5 1.4-1.2 1.9-2z" fill="currentColor"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M12.5 7H11a1 1 0 0 0-1 1v2h2.5l-.5 2.5H10V17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#">Mobile App</a>
+        <a href="#">Integrations</a>
+        <a href="#">Changelog</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Solutions</h4>
+        <a href="#">Domiciliary Care</a>
+        <a href="#">Supported Living</a>
+        <a href="#">Care Homes</a>
+        <a href="#">Extra Care Housing</a>
+        <a href="#">Live-In Care</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#">Documentation</a>
+        <a href="#">Blog</a>
+        <a href="#">CQC Guide</a>
+        <a href="#">Webinars</a>
+        <a href="#">Case Studies</a>
+        <a href="#">Help Centre</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About Us</a>
+        <a href="#">Careers</a>
+        <a href="#">Partners</a>
+        <a href="#">Press</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2024 RoundSys Ltd. Registered in England &amp; Wales. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">GDPR</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
