@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Pulse UK — Dashboard</title>
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="app">
+
+<!-- ═══════════════════════════════════════════════════════════
+     SIDEBAR
+═══════════════════════════════════════════════════════════ -->
+<aside class="sidebar">
+  <div class="sidebar-brand">
+    <div class="brand-icon">
+      <svg viewBox="0 0 20 20"><polyline points="2,10 6,4 9,14 12,7 15,10 18,10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <div>
+      <div class="brand-name">Property Pulse</div>
+      <div class="brand-sub">UK · Investor Plan</div>
+    </div>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-label">Core</div>
+    <div class="nav-item active" data-tab="deal-radar">
+      <span class="nav-icon">📡</span> Deal Radar
+      <span class="nav-badge red">3</span>
+    </div>
+    <div class="nav-item" data-tab="brrrr-calc">
+      <span class="nav-icon">🧮</span> BRRRR Calculator
+    </div>
+    <div class="nav-item" data-tab="yield-map">
+      <span class="nav-icon">🗺️</span> Yield Map
+    </div>
+    <div class="nav-item" data-tab="portfolio">
+      <span class="nav-icon">📊</span> Portfolio
+    </div>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-label">Tools</div>
+    <div class="nav-item" data-tab="ai-coach">
+      <span class="nav-icon">🤖</span> AI Investment Coach
+    </div>
+    <div class="nav-item" data-tab="alerts">
+      <span class="nav-icon">🔔</span> Smart Alerts
+      <span class="nav-badge green">ON</span>
+    </div>
+  </div>
+
+  <div class="sidebar-section">
+    <div class="sidebar-label">Account</div>
+    <div class="nav-item">
+      <span class="nav-icon">⚙️</span> Settings
+    </div>
+    <div class="nav-item">
+      <span class="nav-icon">🏦</span> Broker Connect
+    </div>
+  </div>
+
+  <div class="sidebar-upgrade">
+    <div class="su-title">Upgrade to Professional</div>
+    <div class="su-desc">Unlock Deal Sourcer marketplace, white-label reports, and unlimited portfolio.</div>
+    <button class="su-btn">Upgrade — £29/mo</button>
+  </div>
+</aside>
+
+<!-- ═══════════════════════════════════════════════════════════
+     MAIN AREA
+═══════════════════════════════════════════════════════════ -->
+<div class="main-area">
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div>
+      <div class="topbar-title" id="topbar-title">Deal Radar</div>
+      <div class="topbar-sub" id="topbar-sub">Scanning UK listings against your criteria</div>
+    </div>
+    <div class="topbar-spacer"></div>
+    <div class="topbar-search">
+      <span class="topbar-search-icon">🔍</span>
+      <input type="text" placeholder="Search postcodes, areas…">
+    </div>
+    <div class="topbar-actions">
+      <button class="topbar-icon-btn" title="Notifications">
+        🔔<span class="notif-dot"></span>
+      </button>
+      <button class="topbar-icon-btn" title="Help">❓</button>
+    </div>
+    <div class="topbar-user">
+      <div class="user-avatar">AO</div>
+      <div>
+        <div class="user-name">Arthur Ononye</div>
+        <div class="user-plan">Investor Plan</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <!-- ═══════════════════════════════════════════════════
+         TAB: DEAL RADAR
+    ═══════════════════════════════════════════════════ -->
+    <div class="tab-panel active" id="tab-deal-radar">
+      <div class="metric-strip">
+        <div class="metric">
+          <div class="metric-label">Deals Found Today</div>
+          <div class="metric-val" id="m-deals">7</div>
+          <div class="metric-change up">↑ 3 since yesterday</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Avg BRRRR Score</div>
+          <div class="metric-val" id="m-score">7.4</div>
+          <div class="metric-change up">↑ 0.3 this week</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Avg Gross Yield</div>
+          <div class="metric-val" id="m-yield">8.6%</div>
+          <div class="metric-change up">↑ vs 7.2% UK avg</div>
+        </div>
+        <div class="metric">
+          <div class="metric-label">Saved to Pipeline</div>
+          <div class="metric-val" id="m-saved">4</div>
+          <div class="metric-change down">2 under offer</div>
+        </div>
+      </div>
+
+      <div class="radar-layout">
+        <!-- FILTERS -->
+        <div class="card filter-panel">
+          <div class="calc-title">🎯 Deal Criteria</div>
+
+          <div class="filter-section">
+            <div class="country-toggle" id="countryToggle">
+              <div class="country-opt active" data-country="scotland">🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland</div>
+              <div class="country-opt" data-country="england">🏴󠁧󠁢󠁥󠁮󠁧󠁿 England</div>
+            </div>
+          </div>
+
+          <div class="filter-section">
+            <label class="filter-label">Postcode / Area</label>
+            <input type="text" class="form-input" id="f-postcode" placeholder="e.g. PA1, G1, EH3" value="PA">
+          </div>
+
+          <div class="filter-section">
+            <label class="filter-label">Strategy</label>
+            <div class="strategy-pills">
+              <div class="strategy-pill active" data-strat="BRRRR">BRRRR</div>
+              <div class="strategy-pill active" data-strat="BTL">BTL</div>
+              <div class="strategy-pill" data-strat="HMO">HMO</div>
+              <div class="strategy-pill" data-strat="SA">SA</div>
+            </div>
+          </div>
+
+          <div class="filter-section">
+            <label class="filter-label">Max Price
+              <span id="price-label">£200,000</span>
+            </label>
+            <input type="range" id="f-price" min="50000" max="500000" step="5000" value="200000" class="calc-slider">
+          </div>
+
+          <div class="filter-section">
+            <label class="filter-label">Min Gross Yield
+              <span id="yield-label">7.0%</span>
+            </label>
+            <input type="range" id="f-yield" min="4" max="15" step="0.5" value="7" class="calc-slider">
+          </div>
+
+          <div class="filter-section">
+            <label class="filter-label">Min BRRRR Score
+              <span id="bscore-label">6.0</span>
+            </label>
+            <input type="range" id="f-bscore" min="1" max="10" step="0.5" value="6" class="calc-slider">
+          </div>
+
+          <button class="btn btn-primary" style="width:100%;justify-content:center" id="scan-btn">
+            📡 Scan Listings Now
+          </button>
+        </div>
+
+        <!-- DEALS -->
+        <div>
+          <div class="deals-header">
+            <div class="deals-count">Showing <strong id="deal-count">7</strong> matching deals — sorted by BRRRR score</div>
+            <div style="display:flex;gap:.5rem">
+              <button class="btn btn-outline btn-sm">Sort ▾</button>
+              <button class="btn btn-outline btn-sm">Filter</button>
+            </div>
+          </div>
+          <div class="deals-grid" id="deals-grid">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════
+         TAB: BRRRR CALCULATOR
+    ═══════════════════════════════════════════════════ -->
+    <div class="tab-panel" id="tab-brrrr-calc">
+      <div class="page-header">
+        <div class="page-title">BRRRR Calculator</div>
+        <div class="page-sub">Buy, Refurbish, Refinance, Rent, Repeat — with Scotland LBTT &amp; England SDLT built-in</div>
+      </div>
+
+      <div class="calc-layout">
+        <!-- INPUTS -->
+        <div class="card">
+          <div class="calc-title">📥 Deal Inputs</div>
+
+          <div class="filter-section">
+            <label class="filter-label">Country / Tax Regime</label>
+            <div class="country-toggle" id="calcCountryToggle">
+              <div class="country-opt active" data-country="scotland">🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (LBTT)</div>
+              <div class="country-opt" data-country="england">🏴󠁧󠁢󠁥󠁮󠁧󠁿 England (SDLT)</div>
+            </div>
+          </div>
+
+          <div class="calc-divider"></div>
+
+          <div class="calc-field">
+            <label>Purchase Price <span id="pp-display">£148,000</span></label>
+            <div class="calc-input-group">
+              <span class="calc-prefix">£</span>
+              <input type="number" id="inp-purchase" value="148000" min="0" step="1000">
+            </div>
+            <input type="range" class="calc-slider" id="sl-purchase" min="50000" max="500000" step="1000" value="148000">
+          </div>
+
+          <div class="calc-field">
+            <label>Renovation Cost <span id="rc-display">£20,000</span></label>
+            <div class="calc-input-group">
+              <span class="calc-prefix">£</span>
+              <input type="number" id="inp-refurb" value="20000" min="0" step="500">
+            </div>
+            <input type="range" class="calc-slider" id="sl-refurb" min="0" max="100000" step="500" value="20000">
+          </div>
+
+          <div class="calc-field">
+            <label>After Repair Value (ARV) <span id="arv-display">£185,000</span></label>
+            <div class="calc-input-group">
+              <span class="calc-prefix">£</span>
+              <input type="number" id="inp-arv" value="185000" min="0" step="1000">
+            </div>
+            <input type="range" class="calc-slider" id="sl-arv" min="50000" max="600000" step="1000" value="185000">
+          </div>
+
+          <div class="calc-field">
+            <label>Monthly Rent <span id="rent-display">£1,125</span></label>
+            <div class="calc-input-group">
+              <span class="calc-prefix">£</span>
+              <input type="number" id="inp-rent" value="1125" min="0" step="25">
+            </div>
+            <input type="range" class="calc-slider" id="sl-rent" min="300" max="5000" step="25" value="1125">
+          </div>
+
+          <div class="calc-field">
+            <label>Monthly Expenses (est.) <span id="exp-display">£180</span></label>
+            <div class="calc-input-group">
+              <span class="calc-prefix">£</span>
+              <input type="number" id="inp-expenses" value="180" min="0" step="10">
+            </div>
+          </div>
+
+          <div class="calc-divider"></div>
+
+          <div class="calc-field">
+            <label>Refinance LTV <span id="ltv-display">75%</span></label>
+            <input type="range" class="calc-slider" id="sl-ltv" min="60" max="85" step="5" value="75">
+          </div>
+
+          <div class="calc-field">
+            <label>Mortgage Rate <span id="rate-display">4.75%</span></label>
+            <input type="range" class="calc-slider" id="sl-rate" min="3" max="8" step="0.25" value="4.75">
+          </div>
+
+          <div class="calc-field">
+            <label>Management Fee <span id="mgmt-display">10%</span></label>
+            <input type="range" class="calc-slider" id="sl-mgmt" min="0" max="20" step="1" value="10">
+          </div>
+        </div>
+
+        <!-- RESULTS -->
+        <div class="results-panel">
+          <div class="brrrr-score-display" id="score-display">
+            <div class="bsd-label">BRRRR DEAL SCORE</div>
+            <div class="bsd-score score-green" id="bsd-score">8.7</div>
+            <div class="bsd-verdict" id="bsd-verdict">BRRRR Ready — Refinance Positive</div>
+            <div class="bsd-sub" id="bsd-sub">Cash released covers 85% of total investment</div>
+          </div>
+
+          <div class="result-rows">
+            <div class="result-row">
+              <span class="result-row-label">Total Capital In</span>
+              <span class="result-row-val" id="r-total-in">£168,000</span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">After Repair Value</span>
+              <span class="result-row-val" id="r-arv">£185,000</span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Refinance Amount (75% LTV)</span>
+              <span class="result-row-val" id="r-refi">£138,750</span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Cash Released</span>
+              <span class="result-row-val green" id="r-cash-out">£29,250</span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Money Left In Deal</span>
+              <span class="result-row-val" id="r-left-in">£138,750</span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Monthly Mortgage</span>
+              <span class="result-row-val" id="r-mortgage">£549</span>
+            </div>
+            <div class="result-row" style="background:#ECFDF5">
+              <span class="result-row-label" style="font-weight:700">Monthly Cash Flow</span>
+              <span class="result-row-val green" id="r-cf">+£396</span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Gross Yield</span>
+              <span class="result-row-val" id="r-gross-yield">9.1%</span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Net Yield</span>
+              <span class="result-row-val green" id="r-net-yield">6.4%</span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">ROI on money left in</span>
+              <span class="result-row-val green" id="r-roi">—</span>
+            </div>
+          </div>
+
+          <div class="tax-calc-box" id="tax-box">
+            <div class="tcb-title" id="tax-title">🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland LBTT Calculation</div>
+            <div class="tcb-rows" id="tax-rows">
+              <!-- Populated by JS -->
+            </div>
+            <div class="tcb-total">
+              <span>Total Tax Due</span>
+              <span id="tax-total">£1,010</span>
+            </div>
+          </div>
+
+          <div style="margin-top:1rem;display:flex;gap:.5rem">
+            <button class="btn btn-primary" style="flex:1;justify-content:center">💾 Save Deal</button>
+            <button class="btn btn-outline" style="flex:1;justify-content:center">📄 Export Report</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════
+         TAB: YIELD MAP
+    ═══════════════════════════════════════════════════ -->
+    <div class="tab-panel" id="tab-yield-map">
+      <div class="page-header">
+        <div class="page-title">Yield Heat Map</div>
+        <div class="page-sub">Click a region to see detailed yield data, price trends, and BRRRR-viable listings</div>
+      </div>
+
+      <div class="map-layout">
+        <div>
+          <div class="uk-regions">
+            <div class="region-section">
+              <div class="region-section-title">🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland — LBTT applies</div>
+              <div class="regions-row">
+                <div class="region-tile rt-green rt-featured selected" data-region="renfrewshire">
+                  <div class="rt-area">Renfrewshire</div>
+                  <div class="rt-yield">9.1%</div>
+                  <div class="rt-count">12 BRRRR deals</div>
+                </div>
+                <div class="region-tile rt-green" data-region="glasgow">
+                  <div class="rt-area">Glasgow City</div>
+                  <div class="rt-yield">8.7%</div>
+                  <div class="rt-count">31 BRRRR deals</div>
+                </div>
+                <div class="region-tile rt-green" data-region="edinburgh">
+                  <div class="rt-area">Edinburgh</div>
+                  <div class="rt-yield">7.4%</div>
+                  <div class="rt-count">8 BRRRR deals</div>
+                </div>
+                <div class="region-tile rt-amber" data-region="dundee">
+                  <div class="rt-area">Dundee</div>
+                  <div class="rt-yield">7.9%</div>
+                  <div class="rt-count">6 BRRRR deals</div>
+                </div>
+              </div>
+              <div class="regions-row" style="margin-top:.6rem">
+                <div class="region-tile rt-green" data-region="falkirk">
+                  <div class="rt-area">Falkirk</div>
+                  <div class="rt-yield">8.4%</div>
+                  <div class="rt-count">9 BRRRR deals</div>
+                </div>
+                <div class="region-tile rt-amber" data-region="aberdeen">
+                  <div class="rt-area">Aberdeen</div>
+                  <div class="rt-yield">7.2%</div>
+                  <div class="rt-count">5 BRRRR deals</div>
+                </div>
+                <div class="region-tile rt-green" data-region="ayrshire">
+                  <div class="rt-area">Ayrshire</div>
+                  <div class="rt-yield">10.1%</div>
+                  <div class="rt-count">17 BRRRR deals</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="region-section" style="margin-top:1rem">
+              <div class="region-section-title">🏴󠁧󠁢󠁥󠁮󠁧󠁿 England &amp; Wales — SDLT applies</div>
+              <div class="regions-row">
+                <div class="region-tile rt-amber" data-region="manchester">
+                  <div class="rt-area">Manchester</div>
+                  <div class="rt-yield">6.8%</div>
+                  <div class="rt-count">28 BRRRR deals</div>
+                </div>
+                <div class="region-tile rt-amber" data-region="liverpool">
+                  <div class="rt-area">Liverpool</div>
+                  <div class="rt-yield">7.1%</div>
+                  <div class="rt-count">22 BRRRR deals</div>
+                </div>
+                <div class="region-tile rt-amber" data-region="leeds">
+                  <div class="rt-area">Leeds</div>
+                  <div class="rt-yield">6.5%</div>
+                  <div class="rt-count">19 BRRRR deals</div>
+                </div>
+                <div class="region-tile rt-red" data-region="london">
+                  <div class="rt-area">London</div>
+                  <div class="rt-yield">4.2%</div>
+                  <div class="rt-count">4 BRRRR deals</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:1rem;display:flex;align-items:center;gap:1.5rem;font-size:12px;color:var(--gray-500)">
+            <div style="display:flex;align-items:center;gap:.4rem"><span style="width:12px;height:12px;background:#ECFDF5;border:2px solid #0F6E56;border-radius:3px;display:inline-block"></span> Strong (>8%)</div>
+            <div style="display:flex;align-items:center;gap:.4rem"><span style="width:12px;height:12px;background:#FFFBEB;border:2px solid #D97706;border-radius:3px;display:inline-block"></span> Moderate (6–8%)</div>
+            <div style="display:flex;align-items:center;gap:.4rem"><span style="width:12px;height:12px;background:#FEF2F2;border:2px solid #DC2626;border-radius:3px;display:inline-block"></span> Weak (&lt;6%)</div>
+          </div>
+        </div>
+
+        <!-- DETAIL PANEL -->
+        <div class="map-detail" id="map-detail">
+          <div class="card map-detail-card">
+            <div class="mdc-header">
+              <div>
+                <div class="mdc-area" id="md-area">Renfrewshire</div>
+                <div style="font-size:12px;color:var(--gray-500);margin-top:.1rem" id="md-country">🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland · LBTT</div>
+              </div>
+              <div class="mdc-yield" id="md-yield">9.1%</div>
+            </div>
+            <div class="mdc-rows" id="md-rows">
+              <!-- Populated by JS -->
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="yield-bar-section">
+              <div class="yield-bar-title">Yield by postcode district</div>
+              <div class="yield-bars" id="yield-bars">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ═══════════════════════════════════════════════════
+         TAB: PORTFOLIO
+    ═══════════════════════════════════════════════════ -->
+    <div class="tab-panel" id="tab-portfolio">
+      <div class="page-header" style="display:flex;align-items:center;justify-content:space-between">
+        <div>
+          <div class="page-title">Portfolio Tracker</div>
+          <div class="page-sub">Menuchah Property Group — 4 active assets</div>
+        </div>
+        <button class="btn btn-primary">+ Add Property</button>
+      </div>
+
+      <div class="portfolio-summary">
+        <div class="port-sum">
+          <div class="port-sum-label">Total Portfolio Value</div>
+          <div class="port-sum-val">£682,000</div>
+        </div>
+        <div class="port-sum">
+          <div class="port-sum-label">Total Equity</div>
+          <div class="port-sum-val green">£214,500</div>
+        </div>
+        <div class="port-sum">
+          <div class="port-sum-label">Monthly Gross Rent</div>
+          <div class="port-sum-val green">£3,950</div>
+        </div>
+        <div class="port-sum">
+          <div class="port-sum-label">Avg Portfolio Yield</div>
+          <div class="port-sum-val">8.9%</div>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Property</th>
+              <th>Strategy</th>
+              <th>Purchase</th>
+              <th>Current Value</th>
+              <th>Equity</th>
+              <th>Monthly Rent</th>
+              <th>Gross Yield</th>
+              <th>Monthly CF</th>
+              <th>Refinance?</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><div class="td-bold">14 Ferry Rd, Paisley</div><div style="font-size:11px;color:var(--gray-400)">PA1 1JH · Purchased Jun 2024</div></td>
+              <td><span class="td-badge badge-btl">BTL</span></td>
+              <td>£125,000</td>
+              <td class="td-bold">£148,000</td>
+              <td class="td-green">£37,000</td>
+              <td class="td-bold">£950</td>
+              <td class="td-green">9.1%</td>
+              <td class="td-green">+£312</td>
+              <td><span style="font-size:11px;color:var(--amber);font-weight:700">Ready Q4 '26</span></td>
+              <td><button class="btn btn-ghost btn-sm">View</button></td>
+            </tr>
+            <tr>
+              <td><div class="td-bold">22 High St, Renfrew</div><div style="font-size:11px;color:var(--gray-400)">PA4 8SZ · Purchased Mar 2024</div></td>
+              <td><span class="td-badge badge-hmo">HMO</span></td>
+              <td>£189,000</td>
+              <td class="td-bold">£220,000</td>
+              <td class="td-green">£56,500</td>
+              <td class="td-bold">£1,550</td>
+              <td class="td-green">9.8%</td>
+              <td class="td-green">+£498</td>
+              <td><span style="font-size:11px;color:var(--green);font-weight:700">✓ Refi now</span></td>
+              <td><button class="btn btn-ghost btn-sm">View</button></td>
+            </tr>
+            <tr>
+              <td><div class="td-bold">8 Glebe St, Greenock</div><div style="font-size:11px;color:var(--gray-400)">PA15 2RN · Purchased Nov 2023</div></td>
+              <td><span class="td-badge badge-sa">SA</span></td>
+              <td>£99,000</td>
+              <td class="td-bold">£118,000</td>
+              <td class="td-green">£29,500</td>
+              <td class="td-bold">£1,200</td>
+              <td class="td-green">12.2%</td>
+              <td class="td-green">+£621</td>
+              <td><span style="font-size:11px;color:var(--green);font-weight:700">✓ Refi now</span></td>
+              <td><button class="btn btn-ghost btn-sm">View</button></td>
+            </tr>
+            <tr>
+              <td><div class="td-bold">31 Wallace Ave, Elderslie</div><div style="font-size:11px;color:var(--gray-400)">PA5 9JT · Purchased Jan 2025</div></td>
+              <td><span class="td-badge badge-btl">BTL</span></td>
+              <td>£135,000</td>
+              <td class="td-bold">£196,000</td>
+              <td class="td-green">£91,500</td>
+              <td class="td-bold">£1,250</td>
+              <td class="td-green">7.6%</td>
+              <td class="td-green">+£287</td>
+              <td><span style="font-size:11px;color:var(--green);font-weight:700">✓ Refi now</span></td>
+              <td><button class="btn btn-ghost btn-sm">View</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+
+    <!-- ═══════════════════════════════════════════════════
+         TAB: AI COACH
+    ═══════════════════════════════════════════════════ -->
+    <div class="tab-panel" id="tab-ai-coach">
+      <div class="page-header">
+        <div class="page-title">AI Investment Coach</div>
+        <div class="page-sub">Powered by Claude Haiku — Ask anything about your deal, strategy, or Scottish property law</div>
+      </div>
+
+      <div class="coach-layout">
+        <div class="card chat-window" style="height:calc(100vh - 220px)">
+          <div class="chat-messages" id="chat-messages">
+            <div class="chat-msg bot">
+              <div class="chat-avatar avatar-bot">PP</div>
+              <div class="chat-bubble bubble-bot">
+                Hello Arthur — I'm your Property Pulse AI Coach. I can help you analyse deals, calculate BRRRR viability, understand Scotland LBTT, assess ethical considerations, and plan your next refinance.<br><br>
+                What would you like to work through today?
+              </div>
+            </div>
+          </div>
+          <div class="chat-input-bar">
+            <input class="chat-input" id="chat-input" placeholder="Ask about any deal, strategy, or Scottish property question…" type="text">
+            <button class="btn btn-primary" id="chat-send">Send</button>
+          </div>
+        </div>
+
+        <div>
+          <div class="card coach-sidebar">
+            <div class="coach-title">Suggested questions</div>
+            <div class="coach-prompts">
+              <div class="coach-prompt">Is the 14 Ferry Rd, Paisley deal a good BRRRR candidate?</div>
+              <div class="coach-prompt">What's the LBTT on a £165,000 property in Scotland as an additional dwelling?</div>
+              <div class="coach-prompt">Which Renfrewshire postcodes have the best BRRRR yield right now?</div>
+              <div class="coach-prompt">Should I use a limited company or personal name for my next purchase?</div>
+              <div class="coach-prompt">Explain Section 24 and how it affects my Greenock SA property.</div>
+              <div class="coach-prompt">Is Ayrshire or Renfrewshire better for BRRRR in 2026?</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ═══════════════════════════════════════════════════
+         TAB: ALERTS
+    ═══════════════════════════════════════════════════ -->
+    <div class="tab-panel" id="tab-alerts">
+      <div class="page-header" style="display:flex;align-items:center;justify-content:space-between">
+        <div>
+          <div class="page-title">Smart Alerts</div>
+          <div class="page-sub">Alerts fire only when a deal meets your exact threshold — no noise</div>
+        </div>
+        <button class="btn btn-primary">+ New Alert Rule</button>
+      </div>
+
+      <div class="alerts-grid">
+        <div class="alert-rule-card">
+          <div class="arc-header">
+            <div>
+              <div class="arc-title">📡 Renfrewshire BRRRR Radar</div>
+              <div class="arc-sub">PA postcodes · BRRRR score ≥ 7.5 · Max £200k</div>
+            </div>
+            <div class="toggle-wrap">
+              <button class="toggle on" data-id="r1"></button>
+            </div>
+          </div>
+          <div class="arc-config">
+            <div class="arc-config-row">
+              <span class="arc-config-label">Area</span>
+              <span class="arc-config-val">PA1, PA2, PA3, PA4, PA5</span>
+            </div>
+            <div class="arc-config-row">
+              <span class="arc-config-label">Min BRRRR Score</span>
+              <span class="arc-config-val">7.5 / 10</span>
+            </div>
+            <div class="arc-config-row">
+              <span class="arc-config-label">Max Price</span>
+              <span class="arc-config-val">£200,000</span>
+            </div>
+            <div class="arc-config-row">
+              <span class="arc-config-label">Min Yield</span>
+              <span class="arc-config-val">8.0%</span>
+            </div>
+            <div class="arc-config-row">
+              <span class="arc-config-label">Alert method</span>
+              <span class="arc-config-val">📧 Email + 📱 Push</span>
+            </div>
+          </div>
+          <div class="arc-last">Last alert: <strong>Today 09:42</strong> — 3-Bed Terrace PA1, score 8.7</div>
+        </div>
+
+        <div class="alert-rule-card">
+          <div class="arc-header">
+            <div>
+              <div class="arc-title">🏠 Glasgow HMO Watch</div>
+              <div class="arc-sub">G postcodes · HMO suitable · Yield ≥ 9%</div>
+            </div>
+            <div class="toggle-wrap">
+              <button class="toggle on" data-id="r2"></button>
+            </div>
+          </div>
+          <div class="arc-config">
+            <div class="arc-config-row">
+              <span class="arc-config-label">Area</span>
+              <span class="arc-config-val">G1 – G14, G21 – G23</span>
+            </div>
+            <div class="arc-config-row">
+              <span class="arc-config-label">Strategy</span>
+              <span class="arc-config-val">HMO</span>
+            </div>
+            <div class="arc-config-row">
+              <span class="arc-config-label">Min Yield</span>
+              <span class="arc-config-val">9.0%</span>
+            </div>
+            <div class="arc-config-row">
+              <span class="arc-config-label">Bedrooms</span>
+              <span class="arc-config-val">4+ beds</span>
+            </div>
+            <div class="arc-config-row">
+              <span class="arc-config-label">Alert method</span>
+              <span class="arc-config-val">📧 Email only</span>
+            </div>
+          </div>
+          <div class="arc-last">Last alert: <strong>Yesterday 14:17</strong> — 5-Bed G12, score 7.9</div>
+        </div>
+
+        <div class="alert-rule-card">
+          <div class="arc-header">
+            <div>
+              <div class="arc-title">🌟 Ayrshire High-Yield</div>
+              <div class="arc-sub">KA postcodes · Any strategy · Score ≥ 8.0</div>
+            </div>
+            <div class="toggle-wrap">
+              <button class="toggle" data-id="r3"></button>
+            </div>
+          </div>
+          <div class="arc-config">
+            <div class="arc-config-row">
+              <span class="arc-config-label">Area</span>
+              <span class="arc-config-val">KA1 – KA26</span>
+            </div>
+            <div class="arc-config-row">
+              <span class="arc-config-label">Min BRRRR Score</span>
+              <span class="arc-config-val">8.0 / 10</span>
+            </div>
+            <div class="arc-config-row">
+              <span class="arc-config-label">Max Price</span>
+              <span class="arc-config-val">£150,000</span>
+            </div>
+            <div class="arc-config-row">
+              <span class="arc-config-label">Alert method</span>
+              <span class="arc-config-val">📱 Push only</span>
+            </div>
+          </div>
+          <div class="arc-last" style="color:var(--gray-400)">Alert paused — enable to start scanning</div>
+        </div>
+
+        <div class="alert-rule-card" style="border-style:dashed;background:var(--gray-50);display:flex;align-items:center;justify-content:center;min-height:200px;cursor:pointer">
+          <div style="text-align:center;color:var(--gray-400)">
+            <div style="font-size:32px;margin-bottom:.5rem">+</div>
+            <div style="font-size:13px;font-weight:600">Create new alert rule</div>
+            <div style="font-size:12px;margin-top:.25rem">Set postcode, strategy, yield threshold</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /content -->
+</div><!-- /main-area -->
+</div><!-- /app -->
+
+<script src="js/app.js"></script>
+</body>
+</html>

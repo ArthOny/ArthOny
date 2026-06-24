@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Pulse UK — AI-Powered BRRRR Deal Scanner</title>
+  <meta name="description" content="Find BRRRR-ready UK properties before the crowd does. AI deal scoring, Scotland LBTT calculator, yield heat maps, and smart alerts — built for the ethical UK property investor.">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     NAVIGATION
+═══════════════════════════════════════════════════════════ -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-pulse">
+        <svg viewBox="0 0 20 20"><polyline points="2,10 6,4 9,14 12,7 15,10 18,10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      Property Pulse UK
+    </a>
+
+    <div class="nav-links">
+      <a href="#features" class="nav-link">Features</a>
+      <a href="#scotland" class="nav-link">Scotland</a>
+      <a href="#how" class="nav-link">How It Works</a>
+      <a href="#pricing" class="nav-link">Pricing</a>
+    </div>
+
+    <div class="nav-actions">
+      <a href="app.html" class="btn btn-ghost">Log In</a>
+      <a href="app.html" class="btn btn-primary">Start Free Trial</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#features" class="nav-link">Features</a>
+    <a href="#scotland" class="nav-link">Scotland</a>
+    <a href="#how" class="nav-link">How It Works</a>
+    <a href="#pricing" class="nav-link">Pricing</a>
+    <a href="app.html" class="btn btn-primary" style="margin-top:.5rem">Start Free Trial</a>
+  </div>
+</nav>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+
+      <div class="hero-content">
+        <div class="hero-tag"><span class="tag-dot"></span> Scotland-First · AI-Powered · June 2026</div>
+        <h1 class="hero-title">Find <em>BRRRR-Ready</em> Deals Before The Crowd Does</h1>
+        <p class="hero-sub">AI deal scoring, live yield data, LBTT &amp; SDLT calculators — all in one tool built for the ethical UK property investor.</p>
+        <div class="hero-actions">
+          <a href="app.html" class="btn btn-primary btn-lg">Start Free Trial</a>
+          <a href="#how" class="btn btn-outline-white btn-lg">See How It Works</a>
+        </div>
+        <div class="hero-proof">
+          <span class="proof-item">No credit card required</span>
+          <span class="proof-item">Scotland LBTT built-in</span>
+          <span class="proof-item">Real-time deal alerts</span>
+        </div>
+      </div>
+
+      <!-- Live Deal Alert Mockup -->
+      <div class="hero-visual">
+        <div class="deal-mockup">
+          <div class="dm-header">
+            <div class="dm-header-left">
+              <span class="dm-dot"></span>
+              <span class="dm-title">Deal Radar — New Alert</span>
+            </div>
+            <span class="dm-badge">LIVE</span>
+          </div>
+
+          <p class="dm-prop">3-Bed Terrace, Paisley</p>
+          <p class="dm-addr">PA1 2NR · Renfrewshire, Scotland</p>
+
+          <div class="dm-grid">
+            <div class="dm-stat">
+              <p class="dm-stat-lbl">Asking Price</p>
+              <p class="dm-stat-val">£148,000</p>
+            </div>
+            <div class="dm-stat">
+              <p class="dm-stat-lbl">Monthly Rent (est.)</p>
+              <p class="dm-stat-val g">£1,125/mo</p>
+            </div>
+            <div class="dm-stat">
+              <p class="dm-stat-lbl">Gross Yield</p>
+              <p class="dm-stat-val g">9.1%</p>
+            </div>
+            <div class="dm-stat">
+              <p class="dm-stat-lbl">LBTT (Scotland)</p>
+              <p class="dm-stat-val y">£1,010</p>
+            </div>
+          </div>
+
+          <div class="dm-score">
+            <div class="dm-score-text">
+              <p class="dm-score-name">BRRRR Score</p>
+              <p class="dm-score-sub">Refinance-ready · Cash flow positive</p>
+            </div>
+            <div class="dm-score-num">8.7<span>/10</span></div>
+          </div>
+
+          <div class="dm-btns">
+            <div class="dm-btn dm-btn-p">View Full Analysis</div>
+            <div class="dm-btn dm-btn-s">Save to Pipeline</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     MARKET STATS BAR
+═══════════════════════════════════════════════════════════ -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-num" data-count="44.6" data-suffix="B">£44.6B</div>
+        <div class="stat-lbl">Global PropTech 2026</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">£3.3B</div>
+        <div class="stat-lbl">UK PropTech market</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">7.2%</div>
+        <div class="stat-lbl">UK BTL avg yield</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">7–12%</div>
+        <div class="stat-lbl">HMO / SA yields</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">20.2%</div>
+        <div class="stat-lbl">PropTech CAGR</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">>70%</div>
+        <div class="stat-lbl">Rightmove market share</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     THE GAP
+═══════════════════════════════════════════════════════════ -->
+<section class="section" id="gap">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="sec-tag">The Market Gap</div>
+      <h2 class="sec-title">Rightmove serves home buyers.<br>We serve investors.</h2>
+      <p class="sec-sub">There is no AI deal-scoring tool built for the UK property investor — especially not one that understands Scotland.</p>
+    </div>
+
+    <div class="gap-grid">
+      <div class="gap-card gap-problem reveal">
+        <h3 class="gap-title">What Rightmove does not do</h3>
+        <p class="gap-source">Rightmove — the UK's #1 portal — for home buyers</p>
+        <ul class="gap-list">
+          <li class="gap-item"><span class="gap-icon">✗</span>No BRRRR viability scoring</li>
+          <li class="gap-item"><span class="gap-icon">✗</span>No rental yield calculation</li>
+          <li class="gap-item"><span class="gap-icon">✗</span>No LBTT (Scotland) or SDLT modelling</li>
+          <li class="gap-item"><span class="gap-icon">✗</span>No refinance cash-out projection</li>
+          <li class="gap-item"><span class="gap-icon">✗</span>No Section 24 / tax impact analysis</li>
+          <li class="gap-item"><span class="gap-icon">✗</span>No investor-specific deal alerts</li>
+          <li class="gap-item"><span class="gap-icon">✗</span>No portfolio tracking for BTL investors</li>
+          <li class="gap-item"><span class="gap-icon">✗</span>No ethical investment screening</li>
+        </ul>
+      </div>
+
+      <div class="gap-card gap-solution reveal">
+        <h3 class="gap-title">What Property Pulse UK does</h3>
+        <p class="gap-source">Property Pulse UK — built for the UK property investor</p>
+        <ul class="gap-list">
+          <li class="gap-item"><span class="gap-icon">✓</span>AI scores every listing 1–10 for BRRRR viability</li>
+          <li class="gap-item"><span class="gap-icon">✓</span>Calculates gross and net rental yield live</li>
+          <li class="gap-item"><span class="gap-icon">✓</span>Scotland LBTT + Additional Dwelling Supplement built-in</li>
+          <li class="gap-item"><span class="gap-icon">✓</span>Full BRRRR refinance model: ARV, 75% LTV, cash released</li>
+          <li class="gap-item"><span class="gap-icon">✓</span>Section 24 impact modelling for higher-rate taxpayers</li>
+          <li class="gap-item"><span class="gap-icon">✓</span>Smart alerts fire only when your exact criteria are met</li>
+          <li class="gap-item"><span class="gap-icon">✓</span>Portfolio tracker with equity and yield dashboard</li>
+          <li class="gap-item"><span class="gap-icon">✓</span>Faith-integrated ethical investment filter</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     FEATURES
+═══════════════════════════════════════════════════════════ -->
+<section class="section features" id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="sec-tag">Core Product Features</div>
+      <h2 class="sec-title">Everything the serious investor needs.<br>Nothing they don't.</h2>
+      <p class="sec-sub">Eight tools. One subscription. One deal score. One decision.</p>
+    </div>
+
+    <div class="feat-grid">
+      <div class="feat-card reveal">
+        <span class="feat-emoji">📡</span>
+        <p class="feat-name">Deal Radar</p>
+        <p class="feat-desc">Set your criteria — postcode, strategy, min yield, max price. Deal Radar monitors live UK listings and scores every match 1–10 using AI, then shows only the deals that meet your parameters.</p>
+      </div>
+
+      <div class="feat-card reveal">
+        <span class="feat-emoji">🔔</span>
+        <p class="feat-name">Smart Alerts</p>
+        <p class="feat-desc">Push or email alert fires only when a deal scores above your threshold. No noise. One message: "Deal found in G1. BRRRR score: 8.2." You look when it matters.</p>
+      </div>
+
+      <div class="feat-card reveal">
+        <span class="feat-emoji">🧮</span>
+        <p class="feat-name">BRRRR Calculator</p>
+        <p class="feat-desc">Full model: purchase, refurb, ARV, 75% LTV refinance, cash released, yield, monthly cash flow. Scotland LBTT and England SDLT both calculated automatically.</p>
+        <span class="feat-tag feat-tag-scotland">Scotland LBTT</span>
+      </div>
+
+      <div class="feat-card reveal">
+        <span class="feat-emoji">🗺️</span>
+        <p class="feat-name">Yield Heat Map</p>
+        <p class="feat-desc">Interactive UK map with rental yield by postcode. Click any region to see average yield, price trend, and number of BRRRR-viable listings. Green = strong. Amber = moderate. Red = weak.</p>
+      </div>
+
+      <div class="feat-card reveal">
+        <span class="feat-emoji">📊</span>
+        <p class="feat-name">Portfolio Tracker</p>
+        <p class="feat-desc">Log your existing properties. Track equity growth, refinance windows, rental performance, and Section 24 / LBTT impact across your whole portfolio in one dashboard.</p>
+      </div>
+
+      <div class="feat-card reveal">
+        <span class="feat-emoji">🤍</span>
+        <p class="feat-name">Ethical Deal Filter</p>
+        <p class="feat-desc">Scores properties on ethical criteria: tenant-friendly areas, fair yield, community impact. Menuchah's faith-integrated investing philosophy built into the algorithm.</p>
+      </div>
+
+      <div class="feat-card reveal">
+        <span class="feat-emoji">🏦</span>
+        <p class="feat-name">Mortgage Broker Connect</p>
+        <p class="feat-desc">When you save a deal, one tap routes you to specialist BTL and SPV mortgage broker partners covering Scottish limited company structures.</p>
+        <span class="feat-tag feat-tag-pro">Affiliate Partner</span>
+      </div>
+
+      <div class="feat-card reveal">
+        <span class="feat-emoji">🤖</span>
+        <p class="feat-name">AI Investment Coach</p>
+        <p class="feat-desc">Claude-powered in-app chat. Ask "Is this a good BRRRR deal in Glasgow?" and receive structured analysis: risk flags, yield projection, LBTT breakdown, next steps.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     COMPETITIVE LANDSCAPE
+═══════════════════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="sec-tag">Competitive Landscape</div>
+      <h2 class="sec-title">The only tool built<br>Scotland-first.</h2>
+      <p class="sec-sub">Every other PropTech tool was built for England. Scotland uses different tax, different tenancy law, and different conveyancing. Only Property Pulse UK models it correctly.</p>
+    </div>
+
+    <div class="comp-wrap reveal">
+      <div class="comp-head">
+        <span>Tool</span>
+        <span>BRRRR scoring</span>
+        <span>Scotland / LBTT</span>
+        <span>AI deal score</span>
+        <span>Ethical filter</span>
+      </div>
+      <div class="comp-row">
+        <span class="tool-name">Rightmove</span>
+        <span class="cn">✗ None</span>
+        <span class="cm">~ Listed only</span>
+        <span class="cn">✗ None</span>
+        <span class="cn">✗ None</span>
+      </div>
+      <div class="comp-row">
+        <span class="tool-name">PropertyData</span>
+        <span class="cy">✓ Yield data</span>
+        <span class="cm">~ Partial</span>
+        <span class="cn">✗ None</span>
+        <span class="cn">✗ None</span>
+      </div>
+      <div class="comp-row">
+        <span class="tool-name">DealCheck / Estately</span>
+        <span class="cy">✓ Strong</span>
+        <span class="cn">✗ England only</span>
+        <span class="cm">~ Basic</span>
+        <span class="cn">✗ None</span>
+      </div>
+      <div class="comp-row">
+        <span class="tool-name">PropertyEngine</span>
+        <span class="cy">✓ Calculators</span>
+        <span class="cn">✗ Limited</span>
+        <span class="cn">✗ None</span>
+        <span class="cn">✗ None</span>
+      </div>
+      <div class="comp-row pp">
+        <span class="tool-name">Property Pulse UK</span>
+        <span class="cy">✓ AI scored</span>
+        <span class="cy">✓ LBTT built-in</span>
+        <span class="cy">✓ 1–10 score</span>
+        <span class="cy">✓ Yes</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SCOTLAND ADVANTAGE
+═══════════════════════════════════════════════════════════ -->
+<section class="scotland" id="scotland">
+  <div class="container">
+    <div class="scotland-grid">
+
+      <div class="reveal">
+        <div class="scot-tag"><span class="scot-flag">🏴󠁧󠁢󠁳󠁣󠁴󠁿</span> The Scotland Advantage</div>
+        <h2 class="scot-title">The permanent moat no English PropTech can cross.</h2>
+        <p class="scot-text">Scotland uses LBTT — Land and Buildings Transaction Tax — not SDLT. Scotland has distinct tenancy law under the Housing (Scotland) Act 2006. Scotland has a separate conveyancing system entirely. No existing deal-scoring tool models Scotland correctly. Property Pulse UK is the only AI property tool built Scotland-first — and that is a defensible, permanent competitive advantage.</p>
+        <div class="scot-badges">
+          <span class="scot-badge">LBTT calculator</span>
+          <span class="scot-badge">Additional Dwelling Supplement</span>
+          <span class="scot-badge">Scottish tenancy law</span>
+          <span class="scot-badge">Renfrewshire / Glasgow / Edinburgh data</span>
+          <span class="scot-badge">SPV mortgage routes</span>
+        </div>
+      </div>
+
+      <div class="scot-stats reveal">
+        <div class="scot-stat-card">
+          <div class="scot-stat-num gold">£0</div>
+          <div class="scot-stat-desc">LBTT on properties up to £145,000 — the sweet spot for BRRRR deals in Paisley and Renfrewshire</div>
+        </div>
+        <div class="scot-stat-card">
+          <div class="scot-stat-num">9.1%</div>
+          <div class="scot-stat-desc">Average gross yield in Renfrewshire postcodes — significantly above the 7.2% UK BTL average</div>
+        </div>
+        <div class="scot-stat-card">
+          <div class="scot-stat-num gold">0</div>
+          <div class="scot-stat-desc">Existing AI deal tools built correctly for Scottish LBTT, ADS, and Housing (Scotland) Act 2006</div>
+        </div>
+        <div class="scot-stat-card">
+          <div class="scot-stat-num">SC877241</div>
+          <div class="scot-stat-desc">Menuchah Property Group — registered Scottish company. A property investor building software from inside the industry.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     HOW IT WORKS
+═══════════════════════════════════════════════════════════ -->
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="sec-tag">How It Works</div>
+      <h2 class="sec-title">From criteria to deal alert<br>in four steps.</h2>
+    </div>
+
+    <div class="how-grid">
+      <div class="how-step reveal">
+        <div class="step-num">1</div>
+        <p class="step-title">Set your deal criteria</p>
+        <p class="step-desc">Enter your target postcode, strategy (BRRRR, BTL, HMO, SA), maximum purchase price, minimum gross yield, and minimum BRRRR score threshold.</p>
+      </div>
+
+      <div class="how-step reveal">
+        <div class="step-num">2</div>
+        <p class="step-title">Deal Radar scans live listings</p>
+        <p class="step-desc">Property Pulse UK monitors live UK property listings against your criteria. Every match is pulled and scored automatically — no manual searching.</p>
+      </div>
+
+      <div class="how-step reveal">
+        <div class="step-num">3</div>
+        <p class="step-title">AI scores each deal 1–10</p>
+        <p class="step-desc">Claude Haiku scores each property on BRRRR viability: cash recovery ratio, yield above benchmark, cash flow, money left in deal after refinance. One number. Clear decision.</p>
+      </div>
+
+      <div class="how-step reveal">
+        <div class="step-num">4</div>
+        <p class="step-title">Alert fires — you act</p>
+        <p class="step-desc">When a deal scores above your threshold, a push or email alert fires instantly. View the full analysis, connect to a mortgage broker, or save to your pipeline — one tap.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     REVENUE STREAMS (for investor/partner audiences)
+═══════════════════════════════════════════════════════════ -->
+<section class="section" style="background: var(--gray-50);">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="sec-tag">Four Revenue Streams</div>
+      <h2 class="sec-title">Day-one income from four<br>independent channels.</h2>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.25rem">
+      <div class="feat-card reveal" style="border-top:3px solid var(--blue-br)">
+        <span class="feat-emoji">💳</span>
+        <p class="feat-name">Subscription</p>
+        <p style="font-size:18px;font-weight:800;color:var(--green);margin:.25rem 0 .5rem">£14.99/month</p>
+        <p class="feat-desc">Monthly access to Deal Radar, Smart Alerts, BRRRR Calculator, and Portfolio Tracker. Target: 500 subscribers by month 6.</p>
+      </div>
+      <div class="feat-card reveal" style="border-top:3px solid var(--green)">
+        <span class="feat-emoji">🏦</span>
+        <p class="feat-name">Mortgage Affiliate</p>
+        <p style="font-size:18px;font-weight:800;color:var(--green);margin:.25rem 0 .5rem">£50–£200/lead</p>
+        <p class="feat-desc">Referral fee per lead sent to BTL and SPV mortgage broker partners. Paid per completed application — passive, no overhead.</p>
+      </div>
+      <div class="feat-card reveal" style="border-top:3px solid var(--amber)">
+        <span class="feat-emoji">📦</span>
+        <p class="feat-name">Deal Sourcer Pro</p>
+        <p style="font-size:18px;font-weight:800;color:var(--green);margin:.25rem 0 .5rem">5–10% commission</p>
+        <p class="feat-desc">Sourcers package and sell deals via the platform. Property Pulse takes 5–10% of each sourcing fee — marketplace model, zero inventory risk.</p>
+      </div>
+      <div class="feat-card reveal" style="border-top:3px solid #7C3AED">
+        <span class="feat-emoji">🎓</span>
+        <p class="feat-name">Investor Education</p>
+        <p style="font-size:18px;font-weight:800;color:var(--green);margin:.25rem 0 .5rem">£49–£297/course</p>
+        <p class="feat-desc">Webinars, deal analysis workshops, and a Scotland-specific BRRRR course. Menuchah-branded content with built-in audience trust.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     PRICING
+═══════════════════════════════════════════════════════════ -->
+<section class="section pricing" id="pricing">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="sec-tag">Simple Pricing</div>
+      <h2 class="sec-title">Start free. Scale as your<br>portfolio grows.</h2>
+      <p class="sec-sub">No lock-in contracts. Cancel any time. Scotland LBTT calculator included on every plan.</p>
+    </div>
+
+    <div class="price-grid">
+
+      <div class="price-card reveal">
+        <p class="price-tier">Explorer</p>
+        <div class="price-amount">
+          <span class="price-currency">£</span>
+          <span class="price-num">0</span>
+          <span class="price-per">/14 days</span>
+        </div>
+        <p class="price-desc">Full access to every feature for 14 days. No credit card required.</p>
+        <ul class="price-feats">
+          <li class="price-feat"><span class="pf-icon">✓</span>Deal Radar — 5 active searches</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>BRRRR Calculator (unlimited)</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>Scotland LBTT calculator</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>Yield heat map</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>3 saved deals</li>
+        </ul>
+        <a href="app.html" class="btn btn-outline">Start Free Trial</a>
+      </div>
+
+      <div class="price-card featured reveal">
+        <span class="price-ribbon">Most Popular</span>
+        <p class="price-tier">Investor</p>
+        <div class="price-amount">
+          <span class="price-currency">£</span>
+          <span class="price-num">14.99</span>
+          <span class="price-per">/month</span>
+        </div>
+        <p class="price-desc">Everything you need to find, analyse, and track BRRRR deals across Scotland and England.</p>
+        <ul class="price-feats">
+          <li class="price-feat"><span class="pf-icon">✓</span>Deal Radar — unlimited searches</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>Smart Alerts — push + email</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>BRRRR Calculator + Section 24</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>Portfolio Tracker (10 properties)</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>AI Investment Coach</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>Mortgage Broker Connect</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>Scotland LBTT + ADS calculator</li>
+        </ul>
+        <a href="app.html" class="btn btn-white">Get Started — £14.99/mo</a>
+      </div>
+
+      <div class="price-card reveal">
+        <p class="price-tier">Professional</p>
+        <div class="price-amount">
+          <span class="price-currency">£</span>
+          <span class="price-num">29</span>
+          <span class="price-per">/month</span>
+        </div>
+        <p class="price-desc">For deal sourcers, portfolio builders, and property educators selling deals and courses.</p>
+        <ul class="price-feats">
+          <li class="price-feat"><span class="pf-icon">✓</span>Everything in Investor</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>Deal Sourcer marketplace listing</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>Portfolio Tracker (unlimited)</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>White-label BRRRR reports</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>Priority AI Coach access</li>
+          <li class="price-feat"><span class="pf-icon">✓</span>Investor community forum</li>
+        </ul>
+        <a href="app.html" class="btn btn-outline">Get Started — £29/mo</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     CTA
+═══════════════════════════════════════════════════════════ -->
+<section class="cta">
+  <div class="container">
+    <h2 class="cta-title">Your next BRRRR deal<br>is already on the market.</h2>
+    <p class="cta-sub">Start your free 14-day trial today. No credit card. Scotland LBTT included. First alert could arrive within the hour.</p>
+    <div class="cta-actions">
+      <a href="app.html" class="btn btn-white btn-lg">Start Free Trial</a>
+      <a href="app.html" class="btn btn-outline-white btn-lg">View Live Dashboard</a>
+    </div>
+    <p class="cta-note">Property Pulse UK · ArthOny Media · Menuchah Property Group SC877241</p>
+  </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <div class="logo-pulse">
+            <svg viewBox="0 0 20 20"><polyline points="2,10 6,4 9,14 12,7 15,10 18,10" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          Property Pulse UK
+        </a>
+        <p>AI-powered deal scanning for the ethical UK property investor. Scotland-first. Built by a property investor, for property investors.</p>
+        <p class="footer-reg">ArthOny Media · Menuchah Property Group SC877241<br>Kingdom Destiny Network · Renfrewshire, Scotland</p>
+      </div>
+      <div>
+        <p class="footer-col-title">Product</p>
+        <div class="footer-links">
+          <a href="#features" class="footer-link">Features</a>
+          <a href="#pricing" class="footer-link">Pricing</a>
+          <a href="app.html" class="footer-link">Dashboard</a>
+          <a href="#" class="footer-link">Changelog</a>
+          <a href="#" class="footer-link">API</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Resources</p>
+        <div class="footer-links">
+          <a href="#" class="footer-link">BRRRR Guide</a>
+          <a href="#" class="footer-link">Scotland LBTT Guide</a>
+          <a href="#" class="footer-link">Yield Calculator</a>
+          <a href="#" class="footer-link">Investor Blog</a>
+          <a href="#" class="footer-link">Webinars</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Company</p>
+        <div class="footer-links">
+          <a href="#" class="footer-link">About Menuchah</a>
+          <a href="#" class="footer-link">Privacy Policy</a>
+          <a href="#" class="footer-link">Terms of Service</a>
+          <a href="#" class="footer-link">Contact</a>
+          <a href="#" class="footer-link">Broker Partners</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Property Pulse UK · ArthOny Media · All rights reserved</span>
+      <span>Built on the shoulders of Menuchah Property Group SC877241</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/landing.js"></script>
+</body>
+</html>
